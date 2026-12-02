@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moustache Pastry</title>
+  <meta name="description" content="Moustache Pastry — pâtisserie artisanale" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="loader" aria-hidden="true"><span class="loader__count">0</span></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__logo">MOUSTACHE PASTRY</a>
+    <nav class="nav__links">
+      <a href="#about" class="magnetic">La maison</a>
+      <a href="#work" class="magnetic">Créations</a>
+      <a href="#contact" class="magnetic">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO : fond WebGL animé + titre révélé lettre par lettre -->
+    <section class="hero" id="top">
+      <canvas class="hero__canvas"></canvas>
+      <div class="hero__content">
+        <p class="eyebrow reveal">Pâtisserie artisanale</p>
+        <h1 class="hero__title split">Moustache Pastry</h1>
+        <p class="hero__sub reveal">Des pâtisseries faites main, avec du caractère.</p>
+        <a href="#work" class="btn magnetic reveal">Voir nos créations</a>
+      </div>
+      <div class="scroll-hint">Scroll</div>
+    </section>
+
+    <!-- MARQUEE : bandeau défilant qui accélère avec le scroll -->
+    <section class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>Croissants ✦ Tartes ✦ Éclairs ✦ Entremets ✦ </span>
+        <span>Croissants ✦ Tartes ✦ Éclairs ✦ Entremets ✦ </span>
+      </div>
+    </section>
+
+    <!-- ABOUT : texte qui s'illumine mot par mot au scroll -->
+    <section class="about" id="about">
+      <p class="about__text scrub-words">
+        Chez Moustache, chaque pâtisserie est façonnée à la main, chaque matin.
+        Beurre de qualité, fruits de saison, et une attention obsessionnelle aux détails.
+      </p>
+    </section>
+
+    <!-- WORK : section horizontale épinglée -->
+    <section class="work" id="work">
+      <div class="work__pin">
+        <h2 class="work__title">Créations</h2>
+        <div class="work__track">
+          <article class="card tilt"><div class="card__img" style="--h:260"></div><h3>Croissant</h3><p>Pur beurre, feuilleté maison</p></article>
+          <article class="card tilt"><div class="card__img" style="--h:320"></div><h3>Tarte citron</h3><p>Meringue flambée</p></article>
+          <article class="card tilt"><div class="card__img" style="--h:20"></div><h3>Éclair</h3><p>Chocolat grand cru</p></article>
+          <article class="card tilt"><div class="card__img" style="--h:170"></div><h3>Paris-Brest</h3><p>Praliné noisette</p></article>
+          <article class="card tilt"><div class="card__img" style="--h:45"></div><h3>Entremets</h3><p>Création du moment</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS : compteurs animés -->
+    <section class="stats">
+      <div class="stat reveal"><span class="counter" data-to="120">0</span><p>Pâtisseries par jour</p></div>
+      <div class="stat reveal"><span class="counter" data-to="35">0</span><p>Recettes maison</p></div>
+      <div class="stat reveal"><span class="counter" data-to="8">0</span><p>Ans de savoir-faire</p></div>
+    </section>
+
+    <!-- CONTACT : sans backend, simple mailto (ou Formspree plus tard) -->
+    <section class="contact" id="contact">
+      <h2 class="contact__title split">Passez nous voir.</h2>
+      <a class="btn btn--big magnetic" href="mailto:contact@exemple.com">contact@exemple.com</a>
+    </section>
+  </main>
+
+  <footer class="footer">© 2026 Moustache Pastry</footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
