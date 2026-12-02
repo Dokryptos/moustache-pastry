@@ -1,22 +1,22 @@
 /* ==========================================================
-   DESIGN TOKENS — c'est ICI qu'on reportera les couleurs,
-   typos et espacements extraits de ton Figma / PDF.
+   DESIGN TOKENS — extraits de « Moustache Pastry — DA B2B.pdf »
    ========================================================== */
 :root {
-  --c-bg: #0a0a0f;
-  --c-fg: #f4f1ea;
-  --c-muted: #8a8794;
-  --c-accent: #7b5cff;
-  --c-accent-2: #00e0c6;
+  --c-bg: #3b2419;        /* brun chocolat (fond) */
+  --c-bg-2: #462c1f;      /* brun survol */
+  --c-cream: #f4ece2;     /* texte principal */
+  --c-muted: rgba(244, 236, 226, 0.58);
+  --c-line: rgba(244, 236, 226, 0.14);
+  --c-tan: #c49a6c;       /* étiquettes dorées (eyebrow) */
+  --c-rose: #d4877f;      /* trait d'accent */
+  --c-pill: #ebe5df;      /* badge */
 
-  --f-display: 'Space Grotesk', system-ui, sans-serif;
-  --f-body: 'Inter', system-ui, sans-serif;
+  --f-serif: 'Cormorant Garamond', Georgia, serif;
+  --f-mono: 'IBM Plex Mono', ui-monospace, monospace;
 
-  --fs-hero: clamp(3rem, 10vw, 9rem);
-  --fs-h2: clamp(2.2rem, 6vw, 5rem);
-  --fs-lead: clamp(1.4rem, 3vw, 2.6rem);
+  --fs-display: clamp(2.4rem, 4.2vw, 4rem);
+  --fs-pole: clamp(2.4rem, 4.4vw, 4.2rem);
 
-  --space: clamp(1.25rem, 4vw, 4rem);
-  --radius: 18px;
-  --ease: cubic-bezier(.16, 1, .3, 1);
+  --pad: clamp(1.25rem, 4.5vw, 4.4rem);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
